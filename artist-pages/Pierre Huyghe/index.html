@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Huyghe | 生态情境艺术 - 艺术家档案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+                background: #0a0a0f;
+                color: #e5e5e5;
+            }
+            h1, h2, h3, .serif {
+                font-family: 'Noto Serif SC', serif;
+            }
+        }
+        @layer components {
+            .gradient-text {
+                background: linear-gradient(135deg, #f5f5f5 0%, #a0a0a0 50%, #f5f5f5 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+            .glow-border {
+                box-shadow: 0 0 30px rgba(255,255,255,0.1), inset 0 0 30px rgba(255,255,255,0.05);
+            }
+            .metro-line {
+                background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+                height: 2px;
+            }
+            .grain {
+                position: relative;
+            }
+            .grain::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+                opacity: 0.03;
+                pointer-events: none;
+            }
+        }
+    </style>
+</head>
+<body class="grain">
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0f]"></div>
+        
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-white/3 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <p class="text-xs tracking-[0.5em] text-gray-500 mb-8 uppercase">Artist Profile</p>
+            
+            <h1 class="text-6xl md:text-8xl font-light mb-6 gradient-text serif tracking-tight">
+                Pierre Huyghe
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-400 font-light mb-4 serif italic">
+                生态情境艺术大师
+            </p>
+            
+            <div class="metro-line w-24 mx-auto my-8"></div>
+            
+            <p class="text-sm md:text-base text-gray-500 max-w-2xl mx-auto leading-relaxed">
+                1962年生于法国巴黎<br>
+                <span class="text-gray-600">Ecosystem Art, Biopolitics & Speculative Fiction</span>
+            </p>
+
+            <div class="mt-16 flex justify-center gap-8 text-xs text-gray-600 tracking-widest">
+                <span>生态</span>
+                <span>·</span>
+                <span>生命</span>
+                <span>·</span>
+                <span>时空</span>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-light text-white serif">
+                        艺术实验
+                    </h2>
+                    
+                    <div class="prose prose-invert prose-lg max-w-none">
+                        <p class="text-gray-400 leading-relaxed">
+                            Pierre Huyghe 创造活的、不断演变的艺术生态系统——将生命系统、技术设备和叙事虚构编织在一起。他的作品跨越物种边界，创造人与非人之间新型的关系模式。
+                        </p>
+                        <p class="text-gray-400 leading-relaxed">
+                            从2012年卡塞尔文献展的"未耕作之地"到与爱彼迎合作的"时间表"，他持续探索后人类时代的美学与伦理。
+                        </p>
+                    </div>
+
+                    <div class="border-l border-white/20 pl-6 py-2">
+                        <p class="text-white serif italic text-lg">
+                            "我想创造一些能够自己改变、自己思考的东西。"
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-[3/4] bg-gradient-to-br from-gray-800 to-gray-900 rounded-sm glow-border p-8 flex flex-col justify-between">
+                        <div class="text-xs text-gray-500 tracking-widest">ARTIST INFO</div>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">出生</div>
+                                <div class="text-white">1962年，法国巴黎</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">国籍</div>
+                                <div class="text-white">法国</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">领域</div>
+                                <div class="text-white">生态艺术、生物艺术、情境艺术</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">代表奖项</div>
+                                <div class="text-white">汉诺威诸神论坛大奖 (2013)</div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs text-gray-600">
+                            创立 Pierre Huyghe 工作室，现居巴黎与纽约
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Works Section -->
+    <section class="py-24 px-6 bg-white/5">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-light text-white serif mb-16 text-center">
+                代表作品
+            </h2>
+
+            <div class="space-y-16">
+                <!-- Work 1 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">Untilled (2012)</div>
+                                <div class="text-xs text-gray-600 tracking-widest">Documenta 13</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">01</div>
+                        <h3 class="text-2xl text-white serif">Untilled (2012)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在卡塞尔弗里德利希阿鲁门博物馆的花园中，一个生态系统自发生成：粉红腿狗、四季开花的植物、蜜蜂建造的蜂巢。这里，时间不受人类日历控制，演化代替静止。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：卡塞尔文献展 13
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 2 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">02</div>
+                        <h3 class="text-2xl text-white serif">The Third Pledge (2017)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            与科学家合作，创造了第一个在月球上永久存在的生物——一种经过基因改造的缓步动物(Tardigrade)，可在极端环境中存活千年，成为地球生命的永恒使者。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：月球表面
+                        </div>
+                    </div>
+                    <div>
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">The Third Pledge</div>
+                                <div class="text-xs text-gray-600 tracking-widest">2017</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 3 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">Human</div>
+                                <div class="text-xs text-gray-600 tracking-widest">2019</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">03</div>
+                        <h3 class="text-2xl text-white serif">Human (2019)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在蓬皮杜中心的展览中，一只克隆犬、数字生命体和人类观众共同存在。作品质疑人类中心主义的终结，探索后人类时代的共生关系。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：巴黎蓬皮杜艺术中心
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Themes Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-light text-white serif mb-12">
+                        核心议题
+                    </h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                01
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">生态系统</h3>
+                                <p class="text-gray-500 text-sm">
+                                    将活的生命系统引入艺术，创造自组织的、不断演变的作品，摆脱人类控制的时间线。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                02
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">后人类主义</h3>
+                                <p class="text-gray-500 text-sm">
+                                    打破人类与非人类、有机与无机、文化与自然之间的二元对立，想象新型的共生关系。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                03
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">推测性虚构</h3>
+                                <p class="text-gray-500 text-sm">
+                                    将科幻与科学事实混合，创造可能的未来场景，邀请观众想象替代性的时间线。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="sticky top-24">
+                        <div class="aspect-square bg-gradient-to-br from-gray-800 to-black border border-white/10 p-12 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-8xl font-light text-white/10 serif mb-4">共生</div>
+                                <div class="text-xs text-gray-600 tracking-[1em] uppercase">Symbiosis</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="py-32 px-6 bg-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <blockquote class="text-3xl md:text-4xl font-light text-white serif leading-relaxed mb-8">
+                "我想知道，当我们不再是唯一的主角时，<br>
+                世界会变成什么样。"
+            </blockquote>
+            <cite class="text-gray-500 not-italic">
+                — Pierre Huyghe
+            </cite>
+        </div>
+    </section>
+
+    <!-- Archive Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-light text-white serif mb-16">
+                重要展览
+            </h2>
+
+            <div class="border border-white/10 p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-white text-xl mb-6 serif">个展精选</h3>
+                        <ul class="space-y-4 text-gray-400 text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>卡塞尔文献展 13 (2012) — 金狮奖</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>威尼斯双年展法国馆 (2001)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>蓬皮杜艺术中心回顾展 (2019)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>泰特现代涡轮大厅 (2013)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-white text-xl mb-6 serif">影响谱系</h3>
+                        <div class="space-y-4 text-sm">
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Édouard Glissant</div>
+                                <div class="text-gray-500">多重关系哲学</div>
+                            </div>
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Bruno Latour</div>
+                                <div class="text-gray-500">行动者网络理论</div>
+                            </div>
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Philippe Parreno</div>
+                                <div class="text-gray-500">电影装置与事件</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="text-white serif text-lg mb-2">Pierre Huyghe</div>
+                <div class="text-gray-600 text-xs">生态情境艺术家档案</div>
+            </div>
+            
+            <div class="text-gray-600 text-xs tracking-widest">
+                生态 · 生命 · 时空
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>

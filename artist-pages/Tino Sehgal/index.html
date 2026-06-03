@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tino Sehgal | 情境艺术先驱 - 艺术家档案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+                background: #0a0a0f;
+                color: #e5e5e5;
+            }
+            h1, h2, h3, .serif {
+                font-family: 'Noto Serif SC', serif;
+            }
+        }
+        @layer components {
+            .gradient-text {
+                background: linear-gradient(135deg, #f5f5f5 0%, #a0a0a0 50%, #f5f5f5 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+            .glow-border {
+                box-shadow: 0 0 30px rgba(255,255,255,0.1), inset 0 0 30px rgba(255,255,255,0.05);
+            }
+            .metro-line {
+                background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+                height: 2px;
+            }
+            .grain {
+                position: relative;
+            }
+            .grain::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+                opacity: 0.03;
+                pointer-events: none;
+            }
+        }
+    </style>
+</head>
+<body class="grain">
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0f]"></div>
+        
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-white/3 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <p class="text-xs tracking-[0.5em] text-gray-500 mb-8 uppercase">Contemporary Artist Profile</p>
+            
+            <h1 class="text-6xl md:text-8xl font-light mb-6 gradient-text serif tracking-tight">
+                Tino Sehgal
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-400 font-light mb-4 serif italic">
+                情境艺术先驱
+            </p>
+            
+            <div class="metro-line w-24 mx-auto my-8"></div>
+            
+            <p class="text-sm md:text-base text-gray-500 max-w-2xl mx-auto leading-relaxed">
+                1976年生于英国伦敦，德英混血艺术家<br>
+                <span class="text-gray-600">Pioneer of Situational Art & Constructed Situations</span>
+            </p>
+
+            <div class="mt-16 flex justify-center gap-8 text-xs text-gray-600 tracking-widest">
+                <span>情境</span>
+                <span>·</span>
+                <span>参与</span>
+                <span>·</span>
+                <span>瞬间</span>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-light text-white serif">
+                        艺术理念
+                    </h2>
+                    
+                    <div class="prose prose-invert prose-lg max-w-none">
+                        <p class="text-gray-400 leading-relaxed">
+                            Tino Sehgal 创造"情境构造"(Constructed Situations)——没有实体作品、没有照片记录、没有展览说明，只有活生生的相遇。观众本身就是艺术品的一部分，每一次互动都是独一无二的现场。
+                        </p>
+                        <p class="text-gray-400 leading-relaxed">
+                            他拒绝物质化的艺术生产，挑战传统艺术市场的收藏逻辑，让艺术回归当下的、身体的、不可复制的经验。
+                        </p>
+                    </div>
+
+                    <div class="border-l border-white/20 pl-6 py-2">
+                        <p class="text-white serif italic text-lg">
+                            "艺术是一种让某事发生的方式，而不是某个被观看的物体。"
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-[3/4] bg-gradient-to-br from-gray-800 to-gray-900 rounded-sm glow-border p-8 flex flex-col justify-between">
+                        <div class="text-xs text-gray-500 tracking-widest">ARTIST INFO</div>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">出生</div>
+                                <div class="text-white">1976年，英国伦敦</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">国籍</div>
+                                <div class="text-white">德国/英国</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">领域</div>
+                                <div class="text-white">情境艺术、行为艺术、参与式艺术</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">代表奖项</div>
+                                <div class="text-white">金狮奖 (2013)</div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs text-gray-600">
+                            现居德国柏林
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Works Section -->
+    <section class="py-24 px-6 bg-white/5">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-light text-white serif mb-16 text-center">
+                代表作品
+            </h2>
+
+            <div class="space-y-16">
+                <!-- Work 1 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-6xl font-light text-white/10 serif mb-4">This Progress</div>
+                                <div class="text-xs text-gray-600 tracking-widest">2006</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">01</div>
+                        <h3 class="text-2xl text-white serif">This Progress (2006)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在古根海姆博物馆螺旋坡道上，观众被一系列"诠释者"引导向上——从儿童到老人，每个人以自己的方式解释"进步"的含义。这件作品探讨知识传递、年龄与视角的流动关系。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：纽约古根海姆博物馆
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 2 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">02</div>
+                        <h3 class="text-2xl text-white serif">These Associations (2012)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在伦敦泰特现代美术馆的涡轮大厅，数十位参与者通过动作、歌声和即兴对话与观众互动。每个人都带着真实的故事，在巨大的工业空间中创造亲密的人际连接。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：伦敦泰特现代美术馆
+                        </div>
+                    </div>
+                    <div>
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">These Associations</div>
+                                <div class="text-xs text-gray-600 tracking-widest">2012</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 3 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">This Situation</div>
+                                <div class="text-xs text-gray-600 tracking-widest">2007</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">03</div>
+                        <h3 class="text-2xl text-white serif">This Situation (2007)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在空白的展厅中，几位参与者围绕哲学话题进行对话，观众可以自由加入或只是旁观。这件作品模糊了表演者与观众的界限，让思考本身成为可体验的艺术。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            持续进行的对话情境
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Themes Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-light text-white serif mb-12">
+                        核心议题
+                    </h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                01
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">反物质化</h3>
+                                <p class="text-gray-500 text-sm">
+                                    拒绝生产可收藏的艺术品，坚持艺术作为当下的、身体的、不可复制的经验。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                02
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">参与式美学</h3>
+                                <p class="text-gray-500 text-sm">
+                                    观众不再是旁观者，而是作品的共同创造者。每一次互动都重新定义艺术本身。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                03
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">口头传承</h3>
+                                <p class="text-gray-500 text-sm">
+                                    作品通过口述和示范代代相传，如同民间传统，拒绝文字记录和图像固化。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="sticky top-24">
+                        <div class="aspect-square bg-gradient-to-br from-gray-800 to-black border border-white/10 p-12 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-8xl font-light text-white/10 serif mb-4">情境</div>
+                                <div class="text-xs text-gray-600 tracking-[1em] uppercase">Situational Art</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="py-32 px-6 bg-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <blockquote class="text-3xl md:text-4xl font-light text-white serif leading-relaxed mb-8">
+                "我不是在创造物体，<br>
+                我是在创造相遇。"
+            </blockquote>
+            <cite class="text-gray-500 not-italic">
+                — Tino Sehgal
+            </cite>
+        </div>
+    </section>
+
+    <!-- Archive Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-light text-white serif mb-16">
+                重要展览
+            </h2>
+
+            <div class="border border-white/10 p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-white text-xl mb-6 serif">个展精选</h3>
+                        <ul class="space-y-4 text-gray-400 text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>威尼斯双年展金狮奖 (2013)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>古根海姆博物馆回顾展 (2010)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>泰特现代美术馆涡轮大厅 (2012)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>卡塞尔文献展 (2007, 2012)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-white text-xl mb-6 serif">影响谱系</h3>
+                        <div class="space-y-4 text-sm">
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Allan Kaprow</div>
+                                <div class="text-gray-500">偶发艺术 (Happenings)</div>
+                            </div>
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Jérôme Bel</div>
+                                <div class="text-gray-500">概念舞蹈</div>
+                            </div>
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Guy Debord</div>
+                                <div class="text-gray-500">情境主义国际</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="text-white serif text-lg mb-2">Tino Sehgal</div>
+                <div class="text-gray-600 text-xs">情境艺术家档案</div>
+            </div>
+            
+            <div class="text-gray-600 text-xs tracking-widest">
+                情境 · 参与 · 瞬间
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>

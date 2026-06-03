@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rirkrit Tiravanija | 关系美学先驱 - 艺术家档案</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                font-family: 'Inter', sans-serif;
+                background: #0a0a0f;
+                color: #e5e5e5;
+            }
+            h1, h2, h3, .serif {
+                font-family: 'Noto Serif SC', serif;
+            }
+        }
+        @layer components {
+            .gradient-text {
+                background: linear-gradient(135deg, #f5f5f5 0%, #a0a0a0 50%, #f5f5f5 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+            .glow-border {
+                box-shadow: 0 0 30px rgba(255,255,255,0.1), inset 0 0 30px rgba(255,255,255,0.05);
+            }
+            .metro-line {
+                background: linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.3) 50%, transparent 100%);
+                height: 2px;
+            }
+            .grain {
+                position: relative;
+            }
+            .grain::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+                opacity: 0.03;
+                pointer-events: none;
+            }
+        }
+    </style>
+</head>
+<body class="grain">
+    <!-- Hero Section -->
+    <header class="min-h-screen flex flex-col justify-center items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#0a0a0f]"></div>
+        
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-white/5 rounded-full blur-3xl animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-64 h-64 bg-white/3 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+            <p class="text-xs tracking-[0.5em] text-gray-500 mb-8 uppercase">Artist Profile</p>
+            
+            <h1 class="text-5xl md:text-7xl font-light mb-6 gradient-text serif tracking-tight">
+                Rirkrit Tiravanija
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-400 font-light mb-4 serif italic">
+                关系美学先驱
+            </p>
+            
+            <div class="metro-line w-24 mx-auto my-8"></div>
+            
+            <p class="text-sm md:text-base text-gray-500 max-w-2xl mx-auto leading-relaxed">
+                1961年生于布宜诺斯艾利斯，泰/阿/美三国混血<br>
+                <span class="text-gray-600">Relational Aesthetics & Social Gathering</span>
+            </p>
+
+            <div class="mt-16 flex justify-center gap-8 text-xs text-gray-600 tracking-widest">
+                <span>烹饪</span>
+                <span>·</span>
+                <span>连接</span>
+                <span>·</span>
+                <span>分享</span>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Concept Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="space-y-8">
+                    <h2 class="text-4xl md:text-5xl font-light text-white serif">
+                        艺术即分享
+                    </h2>
+                    
+                    <div class="prose prose-invert prose-lg max-w-none">
+                        <p class="text-gray-400 leading-relaxed">
+                            Rirkrit Tiravanija 重新定义了艺术的可能性——他不在画廊展示物品，而是为观众烹饪食物。从泰式炒河粉到咖喱，他的作品将日常行为转化为艺术体验，在饮食中建立人与人的真实连接。
+                        </p>
+                        <p class="text-gray-400 leading-relaxed">
+                            作为关系美学的旗手，他证明了艺术的本质不在于物体，而在于人与人之间的相遇和互动——真正的艺术发生在"之间"。
+                        </p>
+                    </div>
+
+                    <div class="border-l border-white/20 pl-6 py-2">
+                        <p class="text-white serif italic text-lg">
+                            "我做的不是烹饪，是创造让人们相遇的情境。"
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="aspect-[3/4] bg-gradient-to-br from-gray-800 to-gray-900 rounded-sm glow-border p-8 flex flex-col justify-between">
+                        <div class="text-xs text-gray-500 tracking-widest">ARTIST INFO</div>
+                        
+                        <div class="space-y-6">
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">出生</div>
+                                <div class="text-white">1961年，阿根廷布宜诺斯艾利斯</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">血统</div>
+                                <div class="text-white">泰国/阿根廷/美国</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">领域</div>
+                                <div class="text-white">关系美学、参与式艺术、烹饪艺术</div>
+                            </div>
+                            <div>
+                                <div class="text-xs text-gray-600 mb-1">教育</div>
+                                <div class="text-white">芝加哥艺术学院 MFA</div>
+                            </div>
+                        </div>
+
+                        <div class="text-xs text-gray-600">
+                            现居纽约与柏林
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Works Section -->
+    <section class="py-24 px-6 bg-white/5">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-light text-white serif mb-16 text-center">
+                代表作品
+            </h2>
+
+            <div class="space-y-16">
+                <!-- Work 1 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-4xl font-light text-white/10 serif mb-4">Untitled (Free/Still)</div>
+                                <div class="text-xs text-gray-600 tracking-widest">1992/2007</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">01</div>
+                        <h3 class="text-2xl text-white serif">Untitled (Free/Still Free) (1992/2007)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在画廊空间中搭起炉灶，为参观者烹煮泰式炒面。食物免费分发，参与者在进食中交谈、相遇。这件作品将艺术转化为真实的社会体验，让"免费"成为最昂贵的礼物。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            MoMA PS1 等全球多个场馆持续呈现
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 2 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">02</div>
+                        <h3 class="text-2xl text-white serif">Pad Thai (1998)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在古根海姆博物馆的螺旋坡道上，Tiravanija 和助手们为成千上万的观众烹制正宗的泰国pad thai。食物成为连接不同文化、阶层和背景人群的媒介。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：所罗门·R·古根海姆博物馆
+                        </div>
+                    </div>
+                    <div>
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">Pad Thai</div>
+                                <div class="text-xs text-gray-600 tracking-widest">1998</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Work 3 -->
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 md:order-1">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-gray-800 to-black border border-white/10 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="text-5xl font-light text-white/10 serif mb-4">do we dream under the same sky</div>
+                                <div class="text-xs text-gray-600 tracking-widest">2015</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="order-1 md:order-2 space-y-6">
+                        <div class="text-6xl font-light text-white/20 serif">03</div>
+                        <h3 class="text-2xl text-white serif">do we dream under the same sky (2015)</h3>
+                        <p class="text-gray-400 leading-relaxed">
+                            在曼谷双年展上，Tiravanija 建造了一个功能性厨房和餐厅，观众可以在此学习泰国食谱、共享晚餐。艺术成为日常生活的延伸，边界消失在食物的香气中。
+                        </p>
+                        <div class="text-xs text-gray-600">
+                            地点：曼谷艺术双年展
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Themes Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-light text-white serif mb-12">
+                        核心议题
+                    </h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                01
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">关系美学</h3>
+                                <p class="text-gray-500 text-sm">
+                                    艺术的价值不在于物件，而在于人与人之间的互动和关系。作品只是触发相遇的媒介。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                02
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">日常仪式</h3>
+                                <p class="text-gray-500 text-sm">
+                                    将烹饪、用餐等日常行为提升为艺术行为，证明艺术可以存在于最平凡的生活时刻。
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-6">
+                            <div class="w-12 h-12 border border-white/20 flex items-center justify-center text-white/60 text-xs shrink-0">
+                                03
+                            </div>
+                            <div>
+                                <h3 class="text-white text-lg mb-2 serif">文化流动</h3>
+                                <p class="text-gray-500 text-sm">
+                                    跨越国籍、文化的边界，通过食物这个普世媒介创造无障碍的交流空间。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="sticky top-24">
+                        <div class="aspect-square bg-gradient-to-br from-gray-800 to-black border border-white/10 p-12 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-8xl font-light text-white/10 serif mb-4">连接</div>
+                                <div class="text-xs text-gray-600 tracking-[1em] uppercase">Connection</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="py-32 px-6 bg-white/5">
+        <div class="max-w-4xl mx-auto text-center">
+            <blockquote class="text-3xl md:text-4xl font-light text-white serif leading-relaxed mb-8">
+                "艺术不是为了生产物品，<br>
+                而是为了创造时刻。"
+            </blockquote>
+            <cite class="text-gray-500 not-italic">
+                — Rirkrit Tiravanija
+            </cite>
+        </div>
+    </section>
+
+    <!-- Archive Section -->
+    <section class="py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-light text-white serif mb-16">
+                重要展览
+            </h2>
+
+            <div class="border border-white/10 p-8 md:p-12">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div>
+                        <h3 class="text-white text-xl mb-6 serif">个展精选</h3>
+                        <ul class="space-y-4 text-gray-400 text-sm">
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>MoMA PS1 回顾展 (2016)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>泰特现代美术馆涡轮大厅 (2014)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>威尼斯双年展金狮奖 (1996)</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="text-white/40">—</span>
+                                <span>布宜诺斯艾利斯双年展 (2014)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-white text-xl mb-6 serif">影响谱系</h3>
+                        <div class="space-y-4 text-sm">
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Nicolas Bourriaud</div>
+                                <div class="text-gray-500">关系美学理论</div>
+                            </div>
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Lars Bang Larsen</div>
+                                <div class="text-gray-500">新概念艺术</div>
+                            </div>
+                            <div class="p-4 bg-white/5 border-l-2 border-white/20">
+                                <div class="text-white mb-1">Mauricio Marimon</div>
+                                <div class="text-gray-500">布宜诺斯艾利斯当代艺术</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 border-t border-white/10">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="text-white serif text-lg mb-2">Rirkrit Tiravanija</div>
+                <div class="text-gray-600 text-xs">关系美学艺术家档案</div>
+            </div>
+            
+            <div class="text-gray-600 text-xs tracking-widest">
+                烹饪 · 连接 · 分享
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(30px)';
+            section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
